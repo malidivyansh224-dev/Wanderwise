@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Bookings — WanderWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>My Bookings</span></div>
+        <h1>My Trips & Reservations</h1>
+        <p>View confirmed itineraries, check booking references, or manage upcoming trips saved in your browser.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="bookings-summary-bar" class="info-grid" style="margin-top:0; margin-bottom:28px;"></div>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; margin-bottom:24px;">
+          <div class="chip-row" style="margin-bottom:0;">
+            <button type="button" class="filter-chip active" data-booking-filter="all">All Bookings</button>
+            <button type="button" class="filter-chip" data-booking-filter="confirmed">Confirmed</button>
+            <button type="button" class="filter-chip" data-booking-filter="cancelled">Cancelled</button>
+          </div>
+          <a href="booking.html" class="btn btn-primary btn-sm">+ Book Another Trip</a>
+        </div>
+
+        <div id="bookings-list" style="display:grid; gap:20px;"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/bookings.js"></script>
+</body>
+</html>

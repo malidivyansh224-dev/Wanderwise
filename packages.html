@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tour Packages — WanderWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Tour Packages</span></div>
+        <h1>Curated Tour Packages</h1>
+        <p>Filter by destination, budget, or duration—every package details stays, activities, meals, and transport upfront.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="form-group">
+            <label for="pkg-search">Search Packages</label>
+            <input id="pkg-search" type="search" class="form-control" placeholder="Search houseboat, safari, villa...">
+          </div>
+          <div class="form-group">
+            <label for="pkg-dest">Destination</label>
+            <select id="pkg-dest" class="form-control">
+              <option value="all">All Destinations</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="pkg-max-price">Max Price (Per Person)</label>
+            <select id="pkg-max-price" class="form-control">
+              <option value="0">Any Budget</option>
+              <option value="500">Under $500</option>
+              <option value="1000">Under $1,000</option>
+              <option value="1500">Under $1,500</option>
+              <option value="2500">Under $2,500</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="pkg-sort">Sort Packages</label>
+            <select id="pkg-sort" class="form-control">
+              <option value="featured">Featured First</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="duration-asc">Duration: Shortest First</option>
+              <option value="rating">Highest Rated</option>
+            </select>
+          </div>
+          <button type="button" id="clear-pkg-filters" class="btn btn-secondary">Reset</button>
+        </div>
+
+        <p id="pkg-count" style="color:var(--slate-500); font-size:0.92rem; margin-bottom:20px;"></p>
+        <div id="packages-grid" class="grid-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/packages.js"></script>
+</body>
+</html>

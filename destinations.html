@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations — WanderWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Destinations</span></div>
+        <h1>Explore Handpicked Destinations</h1>
+        <p>Browse our 10 signature domestic and international getaways—save your favourites or dive straight into tailored tour packages.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="chip-row" aria-label="Quick destination filters">
+          <button type="button" class="filter-chip active" data-region-chip="all">All Destinations (10)</button>
+          <button type="button" class="filter-chip" data-region-chip="domestic">Domestic Escapes</button>
+          <button type="button" class="filter-chip" data-region-chip="international">International Wonders</button>
+          <button type="button" class="filter-chip" data-region-chip="favorites">♥ My Favourites</button>
+        </div>
+
+        <div class="filter-bar">
+          <div class="form-group">
+            <label for="dest-search">Search Destination</label>
+            <input id="dest-search" type="search" class="form-control" placeholder="Search Goa, Bali, Alps, beach...">
+          </div>
+          <div class="form-group">
+            <label for="dest-region">Region</label>
+            <select id="dest-region" class="form-control">
+              <option value="all">All Regions</option>
+              <option value="domestic">Domestic (India)</option>
+              <option value="international">International</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="dest-sort">Sort By</label>
+            <select id="dest-sort" class="form-control">
+              <option value="featured">Recommended</option>
+              <option value="price-asc">Starting Price: Low to High</option>
+              <option value="price-desc">Starting Price: High to Low</option>
+              <option value="rating">Top Rated</option>
+            </select>
+          </div>
+          <button type="button" id="clear-dest-filters" class="btn btn-secondary">Clear Filters</button>
+        </div>
+
+        <p id="dest-count" style="color:var(--slate-500); font-size:0.92rem; margin-bottom:20px;"></p>
+        <div id="destinations-grid" class="grid-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/destinations.js"></script>
+</body>
+</html>

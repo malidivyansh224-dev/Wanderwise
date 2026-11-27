@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ — WanderWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>FAQ</span></div>
+        <h1>Frequently Asked Questions</h1>
+        <p>Everything you need to know about WanderWise tour packages, pricing, cancellations, and trip management.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:860px;">
+        <div class="filter-bar" style="grid-template-columns: 1fr;">
+          <div class="form-group">
+            <label for="faq-search">Search Questions</label>
+            <input id="faq-search" type="search" class="form-control" placeholder="Search cancellation, booking reference, meals, LocalStorage...">
+          </div>
+        </div>
+
+        <div id="faq-list" class="faq-list"></div>
+
+        <div class="panel" style="margin-top:36px; text-align:center;">
+          <h3 style="margin-bottom:8px;">Still have questions?</h3>
+          <p style="color:var(--slate-500); margin-bottom:18px;">Our travel concierges are happy to help customize your itinerary.</p>
+          <a href="contact.html" class="btn btn-primary">Contact Our Team</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

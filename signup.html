@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up — WanderWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="auth-wrapper">
+    <div class="auth-card" style="max-width:520px;">
+      <span class="eyebrow">Join WanderWise</span>
+      <h1 style="font-size:1.9rem; margin-bottom:8px;">Create Your Traveler Account</h1>
+      <p style="color:var(--slate-500); font-size:0.93rem; margin-bottom:20px;">Save favourite destinations and speed through tour bookings.</p>
+
+      <div class="alert-banner alert-info">
+        <span><strong>Prototype Notice:</strong> Account registration is simulated in browser <code>LocalStorage</code>. Production authentication requires a secure backend and encrypted credential storage.</span>
+      </div>
+
+      <div id="auth-error" class="alert-banner alert-warning" style="display:none;"></div>
+
+      <form id="signup-form" novalidate style="display:grid; gap:14px;">
+        <div class="form-group">
+          <label for="signup-name">Full Name *</label>
+          <input id="signup-name" type="text" class="form-control" placeholder="e.g., Aarav Sharma" required>
+        </div>
+        <div class="grid-2" style="gap:14px;">
+          <div class="form-group">
+            <label for="signup-email">Email Address *</label>
+            <input id="signup-email" type="email" class="form-control" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="signup-phone">Phone Number *</label>
+            <input id="signup-phone" type="tel" class="form-control" placeholder="+1 555 234 5678" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="signup-city">City (Optional)</label>
+          <input id="signup-city" type="text" class="form-control" placeholder="e.g., Bengaluru / New York">
+        </div>
+        <div class="grid-2" style="gap:14px;">
+          <div class="form-group">
+            <label for="signup-password">Password *</label>
+            <input id="signup-password" type="password" class="form-control" placeholder="Min. 6 characters" required>
+          </div>
+          <div class="form-group">
+            <label for="signup-confirm">Confirm Password *</label>
+            <input id="signup-confirm" type="password" class="form-control" placeholder="Repeat password" required>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg" style="width:100%; margin-top:4px;">Create Account</button>
+      </form>
+
+      <p style="text-align:center; margin-top:20px; font-size:0.92rem; color:var(--slate-500);">
+        Already have an account? <a href="login.html" style="color:var(--blue-700); font-weight:600;">Sign in</a>
+      </p>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
