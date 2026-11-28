@@ -181,7 +181,7 @@ const WanderUI = {
               </span>
               <span>Wander<em>Wise</em></span>
             </a>
-            <p>Curating memorable domestic and international journeys with transparent pricing, handpicked boutique hotels, and 24/7 traveler support.</p>
+            <p>A student web development project demonstrating destination browsing, tour package filtering, and LocalStorage trip booking.</p>
           </div>
 
           <div>
@@ -195,29 +195,29 @@ const WanderUI = {
           </div>
 
           <div>
-            <h4>Company</h4>
+            <h4>Project</h4>
             <ul class="footer-links">
-              <li><a href="about.html">About Us</a></li>
-              <li><a href="contact.html">Contact Us</a></li>
-              <li><a href="faq.html">Frequently Asked Questions</a></li>
+              <li><a href="about.html">About Project</a></li>
+              <li><a href="contact.html">Contact Form</a></li>
+              <li><a href="faq.html">FAQ</a></li>
               <li><a href="profile.html">Traveler Profile</a></li>
             </ul>
           </div>
 
           <div>
-            <h4>Traveler Support</h4>
+            <h4>Demo Links</h4>
             <ul class="footer-links">
-              <li><a href="mailto:support@wanderwise.com">support@wanderwise.com</a></li>
-              <li><a href="tel:+18005550199">+1 (800) 555-0199</a></li>
-              <li><span>Mon – Sun: 24/7 Live Concierge</span></li>
-              <li><a href="login.html">Account Sign In</a></li>
+              <li><a href="contact.html">Inquiry Form (Demo)</a></li>
+              <li><a href="login.html">Demo Sign In</a></li>
+              <li><a href="signup.html">Create Account</a></li>
+              <li><span>Storage: Browser LocalStorage</span></li>
             </ul>
           </div>
         </div>
 
         <div class="footer-bottom">
-          <span>© ${new Date().getFullYear()} WanderWise Tours & Travel. All rights reserved.</span>
-          <span>Demo Platform — Client-side LocalStorage enabled for bookings & profiles.</span>
+          <span>© ${new Date().getFullYear()} WanderWise — Student Web Development Project.</span>
+          <span>Demo Prototype — Client-side LocalStorage enabled for bookings &amp; profiles.</span>
         </div>
       </div>
     `;
@@ -301,7 +301,7 @@ const WanderUI = {
         <div class="card-body">
           <div class="card-meta-row">
             <span>${this.escapeHtml(dest.country)} • ${this.escapeHtml(dest.region)}</span>
-            <span class="rating-pill">★ ${dest.rating} (${dest.reviews})</span>
+            <span>${this.escapeHtml(dest.durationRange)}</span>
           </div>
           <h3 class="card-title">${this.escapeHtml(dest.name)}</h3>
           <p class="card-desc">${this.escapeHtml(dest.shortDesc)}</p>
@@ -327,7 +327,7 @@ const WanderUI = {
         <div class="card-body">
           <div class="card-meta-row">
             <span>${this.escapeHtml(pkg.destinationName)} • ${this.escapeHtml(pkg.category)}</span>
-            <span class="rating-pill">★ ${pkg.rating}</span>
+            <span>Tour Package</span>
           </div>
           <h3 class="card-title">${this.escapeHtml(pkg.name)}</h3>
           <p class="card-desc">${this.escapeHtml(pkg.description)}</p>

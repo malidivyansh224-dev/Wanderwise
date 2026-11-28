@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
           .toUpperCase();
         return `
           <article class="testimonial-card reveal">
-            <div class="stars" aria-label="${t.rating} out of 5 stars">${'★'.repeat(t.rating)}</div>
+            <span class="eyebrow" style="margin-bottom:0; align-self:flex-start;">Sample Feedback</span>
             <p class="testimonial-quote">"${WanderUI.escapeHtml(t.quote)}"</p>
             <div class="testimonial-author">
               <div class="author-avatar">${initials}</div>

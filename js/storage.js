@@ -19,10 +19,10 @@ const WanderStorage = {
       const demoUsers = [
         {
           id: 'usr-demo-1',
-          name: 'Elena Vance',
+          name: 'Demo Traveler',
           email: 'demo@wanderwise.com',
-          phone: '+1 (555) 234-8910',
-          city: 'San Francisco, USA',
+          phone: '+1 (555) 010-0000',
+          city: 'Sample City',
           password: 'Password123',
           createdAt: '2026-01-15T09:00:00Z'
         }
@@ -35,9 +35,9 @@ const WanderStorage = {
         {
           reference: 'WW-2026-4812',
           userEmail: 'demo@wanderwise.com',
-          customerName: 'Elena Vance',
+          customerName: 'Demo Traveler',
           email: 'demo@wanderwise.com',
-          phone: '+1 (555) 234-8910',
+          phone: '+1 (555) 010-0000',
           destinationId: 'bali',
           destinationName: 'Bali',
           packageId: 'pkg-bali-island',
@@ -209,7 +209,7 @@ const WanderStorage = {
     }
     subs.push(clean);
     this.setJSON(WW_STORAGE_KEYS.NEWSLETTER, subs);
-    return { ok: true, message: 'Welcome aboard! Exclusive travel offers are on the way.' };
+    return { ok: true, message: 'Subscribed! Your email was saved locally in this browser demo.' };
   },
 
   saveContactMessage(msg) {

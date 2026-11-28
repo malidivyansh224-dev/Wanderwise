@@ -50,8 +50,8 @@ document.addEventListener('DOMContentLoaded', () => {
       list = [...list].sort((a, b) => a.startingPrice - b.startingPrice);
     } else if (sortBy === 'price-desc') {
       list = [...list].sort((a, b) => b.startingPrice - a.startingPrice);
-    } else if (sortBy === 'rating') {
-      list = [...list].sort((a, b) => b.rating - a.rating);
+    } else if (sortBy === 'name') {
+      list = [...list].sort((a, b) => a.name.localeCompare(b.name));
     }
 
     if (countLabel) {

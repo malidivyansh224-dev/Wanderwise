@@ -1,6 +1,6 @@
 /**
  * WanderWise — Tour Packages Page Script
- * Search, destination filter, max price filter, category filter, and price/rating sorting.
+ * Search, destination filter, max price filter, and price/duration sorting.
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -60,8 +60,8 @@ document.addEventListener('DOMContentLoaded', () => {
       list = [...list].sort((a, b) => b.price - a.price);
     } else if (sortBy === 'duration-asc') {
       list = [...list].sort((a, b) => a.days - b.days);
-    } else if (sortBy === 'rating') {
-      list = [...list].sort((a, b) => b.rating - a.rating);
+    } else if (sortBy === 'duration-desc') {
+      list = [...list].sort((a, b) => b.days - a.days);
     }
 
     if (countLabel) {

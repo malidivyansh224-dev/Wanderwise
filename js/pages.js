@@ -24,11 +24,11 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       WanderStorage.saveContactMessage({ name, email, subject, message });
-      WanderUI.showToast('Thank you! Our travel advisors will respond within 24 hours.');
+      WanderUI.showToast('Demo inquiry saved in your browser.');
       if (statusEl) {
         statusEl.style.display = 'flex';
         statusEl.className = 'alert-banner alert-success';
-        statusEl.textContent = `Message received from ${name}. A WanderWise specialist will reach out to ${email} shortly.`;
+        statusEl.textContent = `Sample inquiry recorded for ${name} (${email}) in browser LocalStorage.`;
       }
       contactForm.reset();
     });

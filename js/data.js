@@ -1,6 +1,6 @@
 /**
- * WanderWise — Travel Catalog Data
- * Contains destinations, tour packages, testimonials, and FAQs.
+ * WanderWise — Sample Travel Catalog Data
+ * Contains sample destinations, tour packages, demo testimonials, and FAQs.
  */
 
 const WANDERWISE_DATA = {
@@ -10,20 +10,18 @@ const WANDERWISE_DATA = {
       name: 'Goa',
       country: 'India',
       region: 'Domestic',
-      tag: 'Beach & Nightlife',
+      tag: 'Beach & Heritage',
       startingPrice: 349,
-      rating: 4.8,
-      reviews: 412,
       bestTime: 'November – February',
       durationRange: '3–5 Days',
       image: 'images/goa.jpg',
-      shortDesc: 'Sun-drenched golden shores, Portuguese heritage quarters, and breezy palm-fringed coastal shacks.',
-      fullDesc: 'Goa blends laid-back coastal charm with centuries-old Indo-Portuguese architecture. Spend mornings kayaking through peaceful mangrove backwaters, afternoons unwinding along Palolem and Baga sands, and evenings enjoying spice-infused Goan seafood under starlit skies.',
+      shortDesc: 'Golden beaches, Portuguese-era churches, and relaxed coastal dining along the Arabian Sea.',
+      fullDesc: 'Goa blends laid-back coastal scenery with centuries-old Indo-Portuguese architecture. Spend mornings kayaking through peaceful mangrove backwaters, afternoons relaxing along Palolem and Baga beaches, and evenings enjoying local Goan seafood.',
       highlights: [
-        'Sunset cruise along the Mandovi River with live folk music',
-        'UNESCO-listed Basilica of Bom Jesus & Fontainhas Latin Quarter walk',
-        'Water sports at Calangute & dolphin-spotting off Sinquerim',
-        'Dudhsagar Falls jeep safari and organic spice plantation tour'
+        'Sunset river cruise along the Mandovi River',
+        'Basilica of Bom Jesus and Fontainhas Latin Quarter walk',
+        'Water sports at Calangute and boat trips off Sinquerim',
+        'Dudhsagar Falls excursion and spice plantation visit'
       ]
     },
     {
@@ -33,18 +31,16 @@ const WANDERWISE_DATA = {
       region: 'Domestic',
       tag: 'Mountain & Adventure',
       startingPrice: 399,
-      rating: 4.8,
-      reviews: 368,
       bestTime: 'October – June',
       durationRange: '4–6 Days',
       image: 'images/manali.jpg',
-      shortDesc: 'Snow-dusted Himalayan peaks, pine-scented valleys, river rafting, and cozy wooden mountain chalets.',
-      fullDesc: 'Nestled in the Kullu Valley, Manali is a year-round alpine escape offering thrilling adventure and tranquil cedar forests. Drive through the dramatic Atal Tunnel to Sissu, paraglide over Solang Valley, and sip hot spiced chai in Old Manali’s artisan cafes.',
+      shortDesc: 'Snow-capped Himalayan peaks, pine valleys, river rafting, and wooden mountain chalets.',
+      fullDesc: 'Located in the Kullu Valley, Manali is a popular mountain getaway offering outdoor adventure and cedar forests. Drive through the Atal Tunnel to Sissu, visit Solang Valley, and explore Old Manali cafes.',
       highlights: [
-        'Solang Valley paragliding, ATV rides, and winter snow activities',
-        'Scenic drive through Atal Tunnel to Lahaul & Sissu Waterfall',
-        'Guided trek through Jogini Falls and ancient Hadimba Temple',
-        'White-water river rafting along the crystal Beas River'
+        'Solang Valley paragliding, ATV rides, and snow activities',
+        'Drive through Atal Tunnel to Lahaul and Sissu Waterfall',
+        'Walk to Jogini Falls and visit Hadimba Temple',
+        'River rafting along the Beas River'
       ]
     },
     {
@@ -54,18 +50,16 @@ const WANDERWISE_DATA = {
       region: 'Domestic',
       tag: 'Mountain & Heritage',
       startingPrice: 549,
-      rating: 4.9,
-      reviews: 524,
       bestTime: 'March – October',
       durationRange: '5–7 Days',
       image: 'images/kashmir.jpg',
-      shortDesc: 'Glassy Dal Lake shikara rides, saffron meadows, Mughal gardens, and snow-crowned Gulmarg ridges.',
-      fullDesc: 'Often celebrated as Paradise on Earth, Kashmir enchants travelers with mirrored Himalayan lakes, floating flower markets, and cedar-lined valleys. Stay aboard a handcrafted cedar houseboat in Srinagar and ride the famous Gulmarg Gondola above alpine clouds.',
+      shortDesc: 'Calm Dal Lake shikara rides, Mughal gardens, saffron fields, and snowy Gulmarg slopes.',
+      fullDesc: 'Kashmir is known for scenic Himalayan lakes, floating flower markets, and green valleys. Experience a traditional wooden houseboat stay in Srinagar and take the Gulmarg Gondola cable car up to snow-covered ridges.',
       highlights: [
-        'Golden-hour Shikara glide across Dal Lake and floating vegetable market',
-        'Gulmarg Gondola cable car ride to Apharwat snow peak',
-        'Pahalgam Lidder Valley riverside walks and Betaab Valley tour',
-        'Traditional Kashmiri Wazwan dining and Mughal Gardens stroll'
+        'Shikara boat ride across Dal Lake and floating market',
+        'Gulmarg Gondola cable car ride to Apharwat peak',
+        'Pahalgam Lidder Valley walks and Betaab Valley tour',
+        'Traditional Kashmiri meals and Mughal Gardens visit'
       ]
     },
     {
@@ -75,18 +69,16 @@ const WANDERWISE_DATA = {
       region: 'Domestic',
       tag: 'Culture & Heritage',
       startingPrice: 329,
-      rating: 4.7,
-      reviews: 289,
       bestTime: 'October – March',
       durationRange: '3–4 Days',
       image: 'images/jaipur.jpg',
-      shortDesc: 'Majestic sandstone forts, royal palaces, vibrant bazaars, and warm Rajasthani hospitality.',
-      fullDesc: 'India’s iconic Pink City captivates with grand Rajput architecture, astronomical marvels at Jantar Mantar, and kaleidoscope textile markets. Watch sunrise cast a rosy glow over Hawa Mahal before ascending the ramparts of Amer Fort.',
+      shortDesc: 'Sandstone hill forts, historic palaces, local craft markets, and Rajasthani cuisine.',
+      fullDesc: 'Known as the Pink City, Jaipur features Rajput forts, Jantar Mantar’s astronomical instruments, and busy textile bazaars. View the Hawa Mahal facade in morning light before visiting the courtyards of Amer Fort.',
       highlights: [
-        'Private heritage tour of Amer Fort, City Palace, and Hawa Mahal',
-        'Sunset panoramic viewpoint from Nahargarh Fort',
-        'Guided street-food and jewelry bazaar walk in Johari Bazaar',
-        'Traditional Rajasthani cultural dinner with folk performances'
+        'Heritage visit to Amer Fort, City Palace, and Hawa Mahal',
+        'Evening city overlook from Nahargarh Fort',
+        'Local street-food and craft market walk in Johari Bazaar',
+        'Traditional Rajasthani dinner with cultural performances'
       ]
     },
     {
@@ -94,20 +86,18 @@ const WANDERWISE_DATA = {
       name: 'Kerala',
       country: 'India',
       region: 'Domestic',
-      tag: 'Nature & Wellness',
+      tag: 'Nature & Backwaters',
       startingPrice: 469,
-      rating: 4.9,
-      reviews: 445,
       bestTime: 'September – March',
       durationRange: '5–6 Days',
       image: 'images/kerala.jpg',
-      shortDesc: 'Emerald backwater houseboats, misty Munnar tea estates, and rejuvenating Ayurvedic wellness.',
-      fullDesc: 'Discover God’s Own Country as you drift through serene coconut-lined canals on a private Kettuvallam houseboat, wander rolling emerald tea hills in Munnar, and spot exotic wildlife across Periyar’s lush spice reserves.',
+      shortDesc: 'Palm-lined backwater houseboats, Munnar tea plantations, and coastal heritage towns.',
+      fullDesc: 'Travel through Kerala from misty green tea hills in Munnar to calm coconut-fringed canals in Alleppey aboard a traditional Kettuvallam houseboat, ending with historic streets in Fort Kochi.',
       highlights: [
-        'Overnight private luxury houseboat cruise in Alleppey backwaters',
-        'Munnar tea plantation trail & Eravikulam National Park visit',
-        'Authentic Ayurvedic wellness massage and Fort Kochi heritage walk',
-        'Kathakali classical dance performance in the evening'
+        'Overnight houseboat cruise in the Alleppey backwaters',
+        'Munnar tea estate trail and Eravikulam National Park visit',
+        'Ayurvedic spa session and Fort Kochi heritage walk',
+        'Evening Kathakali classical dance performance'
       ]
     },
     {
@@ -115,20 +105,18 @@ const WANDERWISE_DATA = {
       name: 'Bali',
       country: 'Indonesia',
       region: 'International',
-      tag: 'Beach & Wellness',
+      tag: 'Beach & Culture',
       startingPrice: 799,
-      rating: 4.9,
-      reviews: 618,
       bestTime: 'April – October',
       durationRange: '5–7 Days',
       image: 'images/bali.jpg',
-      shortDesc: 'Terraced emerald jungles in Ubud, cliffside sea temples, and turquoise island reefs.',
-      fullDesc: 'Bali offers an effortless balance of spiritual serenity and tropical adventure. Wake up to misty Ubud rice paddies, snorkel alongside manta rays off Nusa Penida, and watch unforgettable sunsets from Uluwatu’s dramatic limestone cliffs.',
+      shortDesc: 'Terraced green rice fields in Ubud, cliffside sea temples, and clear island beaches.',
+      fullDesc: 'Bali combines lush inland hills with tropical coastlines. Visit Ubud’s rice terraces and temples, take a day trip to Nusa Penida’s coastal cliffs, and watch sunset from Uluwatu.',
       highlights: [
-        'Tegalalang Rice Terraces swing and Sacred Monkey Forest tour',
-        'Full-day Nusa Penida island speedboat & Kelingking Beach excursion',
-        'Uluwatu Temple sunset Kecak fire dance & Jimbaran seafood dinner',
-        'Balinese spa ritual and traditional cooking workshop'
+        'Tegalalang Rice Terraces and Sacred Monkey Forest tour',
+        'Full-day Nusa Penida boat trip and Kelingking Beach visit',
+        'Uluwatu Temple sunset dance and Jimbaran beach dinner',
+        'Balinese spa visit and local cooking class'
       ]
     },
     {
@@ -136,20 +124,18 @@ const WANDERWISE_DATA = {
       name: 'Dubai',
       country: 'UAE',
       region: 'International',
-      tag: 'Luxury & City',
+      tag: 'City & Desert',
       startingPrice: 899,
-      rating: 4.8,
-      reviews: 579,
       bestTime: 'November – March',
       durationRange: '4–6 Days',
       image: 'images/dubai.jpg',
-      shortDesc: 'Futuristic skyline marvels, golden desert dune safaris, luxury marinas, and world-class dining.',
-      fullDesc: 'Where ultra-modern engineering meets Arabian desert heritage, Dubai dazzles at every turn. Ascend the Burj Khalifa observation deck, cruise past glowing skyscrapers in Dubai Marina, and dine beneath the stars at a Bedouin desert camp.',
+      shortDesc: 'Modern city skyscrapers, desert dune safaris, waterfront marinas, and traditional souks.',
+      fullDesc: 'Dubai pairs modern landmarks with Arabian desert experiences. Visit the Burj Khalifa observation deck, cruise through Dubai Marina, explore historic Al Fahidi, and join an evening desert camp.',
       highlights: [
-        'Burj Khalifa At The Top (124th/125th floor) & Dubai Fountain show',
-        '4x4 Red Dunes desert safari with BBQ dinner and Tanoura show',
-        'Dubai Marina luxury yacht cruise & Museum of the Future entry',
-        'Old Dubai Abra boat ride across the Creek & Gold Souk visit'
+        'Burj Khalifa observation deck and Dubai Fountain show',
+        '4x4 desert dune safari with camp dinner',
+        'Dubai Marina boat cruise and Museum of the Future visit',
+        'Abra boat ride across Dubai Creek and Gold Souk walk'
       ]
     },
     {
@@ -159,18 +145,16 @@ const WANDERWISE_DATA = {
       region: 'International',
       tag: 'Mountain & Scenic',
       startingPrice: 1699,
-      rating: 4.9,
-      reviews: 391,
       bestTime: 'May – September',
       durationRange: '6–8 Days',
       image: 'images/switzerland.jpg',
-      shortDesc: 'Panoramic alpine rail journeys, glacial peaks at Jungfraujoch, and storybook lakeside towns.',
-      fullDesc: 'Experience postcard perfection across Lucerne, Interlaken, and Zermatt. Ride panoramic glass-domed Swiss trains past turquoise glacial lakes, ascend to Europe’s highest railway station, and savor artisanal Swiss chocolate in alpine villages.',
+      shortDesc: 'Scenic alpine train routes, snowy mountain peaks at Jungfraujoch, and lakeside towns.',
+      fullDesc: 'Explore Lucerne, Interlaken, and surrounding alpine valleys by train and boat. Ride mountain railways past glacial lakes, ascend to Jungfraujoch, and walk through traditional Swiss villages.',
       highlights: [
-        'Jungfraujoch – Top of Europe cogwheel train excursion',
-        'Mt. Titlis Rotair revolving cable car & Cliff Walk from Lucerne',
-        'Scenic Lake Brienz cruise and Lauterbrunnen Valley waterfalls',
-        'Swiss Travel Pass included for seamless regional rail travel'
+        'Jungfraujoch mountain railway excursion',
+        'Mt. Titlis cable car and Cliff Walk from Lucerne',
+        'Lake Brienz boat trip and Lauterbrunnen waterfalls',
+        'Swiss Travel Pass for trains, buses, and lake ferries'
       ]
     },
     {
@@ -178,20 +162,18 @@ const WANDERWISE_DATA = {
       name: 'Paris',
       country: 'France',
       region: 'International',
-      tag: 'Culture & Romance',
+      tag: 'Culture & City',
       startingPrice: 1399,
-      rating: 4.8,
-      reviews: 486,
       bestTime: 'April – October',
       durationRange: '5–6 Days',
       image: 'images/paris.jpg',
-      shortDesc: 'Iconic boulevards, the sparkling Eiffel Tower, world-renowned art museums, and riverside bistros.',
-      fullDesc: 'Stroll along sunlit Seine embankments, admire masterpieces at the Louvre, and sip espresso in Montmartre’s cobblestone squares. Paris rewards curious travelers with timeless elegance, couture avenues, and Michelin-grade patisseries.',
+      shortDesc: 'Historic boulevards, the Eiffel Tower, famous art museums, and riverside cafes.',
+      fullDesc: 'Walk along the Seine River, explore art collections at the Louvre, and visit classic neighborhoods like Montmartre. Paris offers iconic architecture, gardens, and historic landmarks.',
       highlights: [
-        'Eiffel Tower summit access & evening illuminated Seine River cruise',
-        'Skip-the-line guided Louvre Museum & Musée d’Orsay art tour',
-        'Half-day Palace of Versailles royal gardens excursion',
-        'Montmartre artisan walking tour and French bakery tasting'
+        'Eiffel Tower visit and evening Seine River boat cruise',
+        'Louvre Museum and Musée d’Orsay art tour',
+        'Half-day Palace of Versailles gardens excursion',
+        'Montmartre walking tour and local bakery visit'
       ]
     },
     {
@@ -199,20 +181,18 @@ const WANDERWISE_DATA = {
       name: 'Maldives',
       country: 'Maldives',
       region: 'International',
-      tag: 'Luxury & Island',
+      tag: 'Island & Beach',
       startingPrice: 1299,
-      rating: 4.9,
-      reviews: 534,
       bestTime: 'November – April',
       durationRange: '4–6 Days',
       image: 'images/maldives.jpg',
-      shortDesc: 'Private overwater villas suspended above luminous turquoise lagoons and coral reefs.',
-      fullDesc: 'Escape to an archipelago of powder-white sandbanks and calm sapphire waters. Step straight from your overwater deck into vibrant coral gardens, enjoy sunset dolphin cruises, and indulge in candlelit beachfront dining.',
+      shortDesc: 'Island resorts, overwater villas, clear turquoise lagoons, and coral reef snorkeling.',
+      fullDesc: 'Made up of coral atolls and sandy islands, the Maldives is ideal for calm lagoon swimming, reef snorkeling, and relaxing beachfront stays with boat transfers from Malé.',
       highlights: [
-        'Overwater or beachfront villa stay with private lagoon access',
-        'Guided house-reef snorkeling with sea turtles and tropical rays',
-        'Sunset Dhoni dolphin cruise & floating breakfast experience',
-        'Speedboat or seaplane island transfers from Malé included'
+        'Beachfront or overwater villa stay with lagoon access',
+        'Coral reef snorkeling excursion',
+        'Evening boat cruise from the resort island',
+        'Return speedboat or seaplane transfers from Malé'
       ]
     }
   ],
@@ -226,15 +206,14 @@ const WANDERWISE_DATA = {
       days: 4,
       nights: 3,
       price: 349,
-      rating: 4.8,
       category: 'Beach',
       featured: true,
       image: 'images/goa.jpg',
-      hotel: '4-Star Seashell Beach Resort, Candolim (Ocean-View Room)',
-      activities: ['Mandovi River Sunset Cruise', 'Old Goa & Fontainhas Guided Walk', 'North Goa Beach Hopping & Water Sports'],
-      food: 'Daily buffet breakfast + 1 authentic Goan coastal seafood dinner',
-      transport: 'Private AC airport transfers & chauffeur-driven sightseeing cab',
-      description: 'An effortless coastal getaway pairing golden sands and thrilling water sports with Old Goa’s rich heritage.'
+      hotel: '4-Star Beach Resort, Candolim (Standard Room)',
+      activities: ['Mandovi River Sunset Cruise', 'Old Goa & Fontainhas Walk', 'North Goa Beach Visit & Water Sports'],
+      food: 'Daily breakfast + 1 Goan seafood dinner',
+      transport: 'AC airport transfers & local sightseeing cab',
+      description: 'A coastal trip combining Goa’s beaches and water sports with historic Old Goa landmarks.'
     },
     {
       id: 'pkg-manali-alpine',
@@ -244,15 +223,14 @@ const WANDERWISE_DATA = {
       days: 5,
       nights: 4,
       price: 429,
-      rating: 4.8,
       category: 'Adventure',
       featured: false,
       image: 'images/manali.jpg',
-      hotel: 'Boutique Cedarwood Mountain Chalet, Old Manali',
-      activities: ['Solang Valley Paragliding & Snow Point', 'Atal Tunnel & Sissu Day Tour', 'Beas River Rafting & Hadimba Temple'],
-      food: 'Daily hearty mountain breakfast and homestyle dinner (MAP plan)',
-      transport: 'Private SUV from Chandigarh/Bhuntar & all local valley transfers',
-      description: 'Crisp mountain air, high-altitude passes, and adrenaline-packed valley adventures in the heart of Himachal.'
+      hotel: 'Mountain Chalet Hotel, Old Manali',
+      activities: ['Solang Valley Sightseeing & Snow Point', 'Atal Tunnel & Sissu Day Tour', 'Beas River Rafting & Hadimba Temple'],
+      food: 'Daily breakfast and dinner (MAP plan)',
+      transport: 'SUV transfers from Chandigarh/Bhuntar & local sightseeing',
+      description: 'Mountain views, high-altitude passes, and valley excursions across Manali and Solang.'
     },
     {
       id: 'pkg-kashmir-paradise',
@@ -262,15 +240,14 @@ const WANDERWISE_DATA = {
       days: 6,
       nights: 5,
       price: 599,
-      rating: 4.9,
       category: 'Scenic',
       featured: true,
       image: 'images/kashmir.jpg',
-      hotel: '1 Night Heritage Dal Lake Houseboat + 4 Nights 4-Star Alpine Resorts (Srinagar, Gulmarg & Pahalgam)',
-      activities: ['Sunset Shikara Ride on Dal Lake', 'Gulmarg Gondola Phase 1 & 2', 'Betaab Valley & Mughal Gardens Tour'],
-      food: 'Daily breakfast & dinner including traditional Kashmiri Kahwa welcome and Wazwan feast',
-      transport: 'Srinagar airport pickup/drop and private Innova Crysta throughout the trip',
-      description: 'Glide across mirrored Himalayan waters and explore snow-kissed meadows across Srinagar, Gulmarg, and Pahalgam.'
+      hotel: '1 Night Dal Lake Houseboat + 4 Nights Mountain Hotels (Srinagar, Gulmarg & Pahalgam)',
+      activities: ['Shikara Ride on Dal Lake', 'Gulmarg Gondola Phase 1 & 2', 'Betaab Valley & Mughal Gardens Tour'],
+      food: 'Daily breakfast & dinner including local Kashmiri dishes',
+      transport: 'Srinagar airport pickup/drop and private car for sightseeing',
+      description: 'Visit Dal Lake, Gulmarg, and Pahalgam with a houseboat stay and mountain excursions.'
     },
     {
       id: 'pkg-jaipur-royal',
@@ -280,15 +257,14 @@ const WANDERWISE_DATA = {
       days: 4,
       nights: 3,
       price: 329,
-      rating: 4.7,
       category: 'Culture',
       featured: false,
       image: 'images/jaipur.jpg',
-      hotel: '4-Star Heritage Haveli Boutique Hotel, Civil Lines',
-      activities: ['Amer Fort Jeep Ascent & Hawa Mahal', 'City Palace & Jantar Mantar Tour', 'Johari Bazaar Culinary Walk'],
-      food: 'Daily breakfast + royal Rajasthani thali dinner with live folk music',
-      transport: 'Private AC sedan for station/airport transfers and full-day city touring',
-      description: 'Step into Rajasthan’s regal past with private palace tours, sunset fort panoramas, and colorful artisan markets.'
+      hotel: 'Heritage Boutique Hotel, Civil Lines',
+      activities: ['Amer Fort & Hawa Mahal Visit', 'City Palace & Jantar Mantar Tour', 'Johari Bazaar Walk'],
+      food: 'Daily breakfast + 1 Rajasthani thali dinner',
+      transport: 'AC sedan for airport/station transfers and city touring',
+      description: 'Explore Jaipur’s historic forts, palaces, and local markets on a 4-day cultural trip.'
     },
     {
       id: 'pkg-kerala-backwaters',
@@ -298,15 +274,14 @@ const WANDERWISE_DATA = {
       days: 6,
       nights: 5,
       price: 529,
-      rating: 4.9,
-      category: 'Wellness',
+      category: 'Nature',
       featured: true,
       image: 'images/kerala.jpg',
-      hotel: 'Munnar Misty Hills Resort + Private Luxury Alleppey Houseboat + Kochi Waterfront Stay',
-      activities: ['Overnight Alleppey Backwater Cruise', 'Munnar Tea Museum & Echo Point', 'Fort Kochi Chinese Fishing Nets & Kathakali Show'],
-      food: 'Daily breakfast + all freshly prepared Kerala meals aboard the houseboat',
-      transport: 'Private AC chauffeur vehicle from Cochin Airport across Munnar, Alleppey & Kochi',
-      description: 'A deeply restorative journey from mist-draped tea plantations to calm palm-fringed canals.'
+      hotel: 'Munnar Hill Resort + Alleppey Houseboat + Kochi Hotel',
+      activities: ['Overnight Alleppey Backwater Cruise', 'Munnar Tea Museum & Echo Point', 'Fort Kochi & Kathakali Show'],
+      food: 'Daily breakfast + meals served aboard the houseboat',
+      transport: 'AC car from Cochin Airport across Munnar, Alleppey & Kochi',
+      description: 'Travel from Munnar’s tea hills to Alleppey’s backwaters and historic Fort Kochi.'
     },
     {
       id: 'pkg-bali-island',
@@ -316,15 +291,14 @@ const WANDERWISE_DATA = {
       days: 6,
       nights: 5,
       price: 849,
-      rating: 4.9,
       category: 'Beach',
       featured: true,
       image: 'images/bali.jpg',
-      hotel: '3 Nights Ubud Jungle Pool Resort + 2 Nights Seminyak Beachfront Hotel',
-      activities: ['Nusa Penida Fast-Boat Island Tour', 'Tegalalang Rice Terraces & Jungle Swing', 'Uluwatu Cliff Sunset & Kecak Fire Dance'],
-      food: 'Daily tropical breakfast + 1 floating breakfast & Jimbaran beachfront dinner',
-      transport: 'Ngurah Rai airport VIP transfers, private English-speaking driver & island ferry tickets',
-      description: 'Immerse yourself in Bali’s iconic rice terraces, sacred sea temples, and dramatic turquoise coastlines.'
+      hotel: '3 Nights Ubud Resort + 2 Nights Seminyak Beach Hotel',
+      activities: ['Nusa Penida Fast-Boat Island Tour', 'Tegalalang Rice Terraces Visit', 'Uluwatu Temple Sunset & Dance Show'],
+      food: 'Daily breakfast + 1 beachfront dinner in Jimbaran',
+      transport: 'Airport transfers, local driver & island ferry tickets',
+      description: 'See Bali’s rice terraces, coastal temples, and Nusa Penida beaches in one itinerary.'
     },
     {
       id: 'pkg-dubai-luxury',
@@ -334,15 +308,14 @@ const WANDERWISE_DATA = {
       days: 5,
       nights: 4,
       price: 949,
-      rating: 4.8,
-      category: 'Luxury',
+      category: 'City',
       featured: true,
       image: 'images/dubai.jpg',
-      hotel: '4-Star Deluxe Hotel near Downtown Dubai & Sheikh Zayed Road',
-      activities: ['Burj Khalifa 124th Floor Entry', 'Premium 4x4 Desert Safari & Camp Show', 'Dubai Marina Dhow Dinner Cruise & Frame Visit'],
-      food: 'Daily international buffet breakfast + Desert BBQ dinner & Marina cruise dinner',
-      transport: 'DXB airport private pickup/drop & air-conditioned coach/SUV tour transfers',
-      description: 'From towering glass skyscrapers to golden desert dunes, enjoy Dubai’s finest architectural and cultural wonders.'
+      hotel: '4-Star Hotel near Downtown Dubai',
+      activities: ['Burj Khalifa 124th Floor Entry', '4x4 Desert Safari & Camp Dinner', 'Dubai Marina Boat Cruise & Dubai Frame'],
+      food: 'Daily breakfast + Desert camp dinner & Marina cruise dinner',
+      transport: 'DXB airport transfers & coach/SUV tour transfers',
+      description: 'Combine modern Dubai landmarks, a Marina cruise, and an evening desert safari.'
     },
     {
       id: 'pkg-swiss-alps',
@@ -352,15 +325,14 @@ const WANDERWISE_DATA = {
       days: 7,
       nights: 6,
       price: 1799,
-      rating: 4.9,
       category: 'Scenic',
       featured: true,
       image: 'images/switzerland.jpg',
-      hotel: '4-Star Alpine Hotels in Lucerne (3 Nights) & Interlaken (3 Nights)',
-      activities: ['Jungfraujoch – Top of Europe Excursion', 'Mt. Titlis Revolving Cable Car', 'Lake Lucerne Cruise & Rhine Falls Visit'],
-      food: 'Daily Swiss continental breakfast + 2 regional fondue and alpine dinners',
-      transport: '6-Day 2nd Class Swiss Travel Pass (unlimited trains, buses & lake boats) + Zurich transfers',
-      description: 'Ride Switzerland’s legendary mountain railways across glacial peaks, emerald lakes, and charming chalet towns.'
+      hotel: '4-Star Hotels in Lucerne (3 Nights) & Interlaken (3 Nights)',
+      activities: ['Jungfraujoch Mountain Excursion', 'Mt. Titlis Cable Car', 'Lake Lucerne Cruise & Rhine Falls'],
+      food: 'Daily breakfast + 2 local alpine dinners',
+      transport: '6-Day 2nd Class Swiss Travel Pass (trains, buses & boats) + Zurich transfers',
+      description: 'Travel by Swiss mountain rail across Lucerne, Interlaken, glacial lakes, and alpine peaks.'
     },
     {
       id: 'pkg-paris-romance',
@@ -370,15 +342,14 @@ const WANDERWISE_DATA = {
       days: 5,
       nights: 4,
       price: 1449,
-      rating: 4.8,
       category: 'Culture',
       featured: false,
       image: 'images/paris.jpg',
-      hotel: '4-Star Parisian Boutique Hotel near Champs-Élysées / Opera District',
-      activities: ['Eiffel Tower Summit & Seine River Cruise', 'Skip-the-Line Louvre Museum Tour', 'Palace of Versailles & Montmartre Walk'],
-      food: 'Daily French croissant & café breakfast + 1 Seine River evening bistro dinner',
-      transport: 'CDG/Orly private airport transfers + 4-day Paris Visite Metro & RER pass',
-      description: 'Fall in love with Paris through curated museum entries, sparkling river cruises, and royal palace gardens.'
+      hotel: 'Boutique Hotel in Central Paris',
+      activities: ['Eiffel Tower & Seine River Cruise', 'Louvre Museum Entry', 'Palace of Versailles & Montmartre Walk'],
+      food: 'Daily breakfast + 1 Seine River evening dinner',
+      transport: 'Airport transfers + 4-day Paris Metro & RER pass',
+      description: 'Visit Paris museums, historic neighborhoods, the Seine River, and Versailles gardens.'
     },
     {
       id: 'pkg-maldives-overwater',
@@ -388,15 +359,14 @@ const WANDERWISE_DATA = {
       days: 5,
       nights: 4,
       price: 1399,
-      rating: 4.9,
-      category: 'Luxury',
+      category: 'Island',
       featured: false,
       image: 'images/maldives.jpg',
-      hotel: '5-Star Overwater Lagoon Villa with Private Sun Deck & Ocean Ladder',
-      activities: ['Guided Coral Reef Snorkeling Safari', 'Sunset Dolphin Cruise', 'Complimentary Kayak & Paddleboard Use'],
-      food: 'Full-board All-Inclusive gourmet dining (breakfast, lunch, dinner & selected beverages)',
-      transport: 'Return speedboat or scenic seaplane transfers from Velana International Airport (Malé)',
-      description: 'Unwind in total tropical serenity with crystal-clear reef waters right beneath your private overwater villa.'
+      hotel: 'Overwater Lagoon Villa with Sun Deck',
+      activities: ['Coral Reef Snorkeling Trip', 'Evening Boat Cruise', 'Kayak & Paddleboard Access'],
+      food: 'Full-board meals (breakfast, lunch & dinner)',
+      transport: 'Return speedboat or seaplane transfers from Malé Airport',
+      description: 'Relax at an island resort with clear lagoon access and guided snorkeling.'
     },
     {
       id: 'pkg-bali-honeymoon',
@@ -406,15 +376,14 @@ const WANDERWISE_DATA = {
       days: 5,
       nights: 4,
       price: 989,
-      rating: 4.9,
       category: 'Wellness',
       featured: false,
       image: 'images/bali.jpg',
-      hotel: '5-Star Private One-Bedroom Pool Villa in Ubud & Nusa Dua',
-      activities: ['Couple’s 90-Minute Balinese Aromatherapy Spa', 'Tirta Empul Water Purification & Waterfall Hike', 'Private Sunset Beach Cabana'],
-      food: 'Daily in-villa floating breakfast + 1 candlelit 4-course garden dinner',
-      transport: 'Private luxury MPV with dedicated chauffeur throughout the itinerary',
-      description: 'Designed for couples and wellness seekers craving private plunge pools, healing spas, and tranquil rice valleys.'
+      hotel: 'Private Pool Villa in Ubud & Nusa Dua',
+      activities: ['Balinese Spa Session', 'Tirta Empul Temple & Waterfall Visit', 'Sunset Beach Visit'],
+      food: 'Daily breakfast + 1 4-course dinner',
+      transport: 'Private car with driver for airport and sightseeing transfers',
+      description: 'A slower-paced Bali itinerary focused on spas, temples, and quiet villa stays.'
     },
     {
       id: 'pkg-swiss-grand',
@@ -424,36 +393,32 @@ const WANDERWISE_DATA = {
       days: 8,
       nights: 7,
       price: 2199,
-      rating: 4.9,
-      category: 'Luxury',
+      category: 'Scenic',
       featured: false,
       image: 'images/switzerland.jpg',
-      hotel: '4-Star Superior Hotels in Paris (3N), Lucerne (2N) & Zermatt (2N)',
-      activities: ['TGV Lyria High-Speed Rail Paris–Switzerland', 'Matterhorn Glacier Paradise', 'Eiffel Tower & Seine Cruise'],
-      food: 'Daily buffet breakfast + 3 curated European dinners',
-      transport: 'High-speed TGV rail tickets, Swiss Travel Pass & private city station transfers',
-      description: 'Combine Parisian elegance with dramatic Swiss alpine peaks in one seamless high-speed European rail holiday.'
+      hotel: '4-Star Hotels in Paris (3N), Lucerne (2N) & Zermatt (2N)',
+      activities: ['High-Speed Rail Paris–Switzerland', 'Matterhorn Glacier Paradise', 'Eiffel Tower & Seine Cruise'],
+      food: 'Daily breakfast + 3 evening dinners',
+      transport: 'High-speed rail tickets, Swiss Travel Pass & station transfers',
+      description: 'Pair Paris sightseeing with Swiss alpine rail travel across Lucerne and Zermatt.'
     }
   ],
 
   testimonials: [
     {
-      name: 'Aarav Mehta',
-      trip: 'Kashmir Crown & Dal Lake Retreat',
-      rating: 5,
-      quote: 'Every transfer, houseboat stay, and Gulmarg Gondola ticket was organized down to the minute. WanderWise made our family trip genuinely stress-free from landing to departure.'
+      name: 'Ananya Verma',
+      trip: 'Sample Review • Kashmir 6D/5N Package',
+      quote: 'The Srinagar houseboat stay and Gulmarg itinerary made planning a multi-day family trip easy to follow.'
     },
     {
-      name: 'Sophia Bennett',
-      trip: 'Bali Tropical Jungles & Nusa Penida',
-      rating: 5,
-      quote: 'Our private driver in Ubud knew the quietest sunrise spots and best local warungs. The pricing was transparent with zero surprise fees.'
+      name: 'Daniel Brooks',
+      trip: 'Sample Review • Bali 6D/5N Package',
+      quote: 'Clear per-person pricing, hotel details, and included Nusa Penida transfers made comparing packages simple.'
     },
     {
-      name: 'Rohan & Priya Nair',
-      trip: 'Maldives Overwater Lagoon Sanctuary',
-      rating: 5,
-      quote: 'Booking our honeymoon through WanderWise was effortless. The overwater villa upgrade and floating breakfast exceeded every expectation.'
+      name: 'Meera Nair',
+      trip: 'Sample Review • Maldives 5D/4N Package',
+      quote: 'Having resort meals, island transfers, and snorkeling activities listed upfront helped us estimate the full trip cost.'
     }
   ],
 
@@ -461,32 +426,32 @@ const WANDERWISE_DATA = {
     {
       category: 'Booking & Pricing',
       q: 'What is included in a WanderWise tour package?',
-      a: 'Every WanderWise package clearly lists accommodation tier, daily meal plan, guided sightseeing activities, and ground/island transportation. International or domestic airfare can be added separately unless specifically stated.'
+      a: 'Each sample package lists hotel details, meal plan, planned sightseeing activities, and local transportation. Airfare is not included unless specifically mentioned.'
     },
     {
       category: 'Booking & Pricing',
-      q: 'How do I receive my booking confirmation and reference number?',
-      a: 'Immediately after completing the booking form, WanderWise generates a unique booking reference (e.g., WW-2026-XXXX) and stores your itinerary in My Bookings so you can view or manage it anytime.'
+      q: 'How do I receive a booking reference number?',
+      a: 'After submitting the booking form, the app generates a sample booking reference (e.g., WW-2026-XXXX) and saves your reservation in LocalStorage so you can view it on My Bookings.'
     },
     {
       category: 'Changes & Cancellations',
-      q: 'Can I cancel or modify a confirmed booking?',
-      a: 'Yes! You can cancel any upcoming trip directly from the My Bookings page. Free cancellation is available up to 14 days before the travel date on standard packages.'
+      q: 'Can I cancel a booking in this demo?',
+      a: 'Yes. You can cancel any sample booking directly from the My Bookings page at any time to test reservation management.'
     },
     {
-      category: 'Travel & Safety',
-      q: 'Are airport transfers and local guides verified?',
-      a: 'All WanderWise chauffeurs, resort partners, and licensed local guides undergo strict quality and safety checks, backed by 24/7 traveler assistance during your trip.'
+      category: 'Project Scope',
+      q: 'Are the tours, hotels, and prices on this site connected to a live booking engine?',
+      a: 'No. WanderWise is a student frontend prototype using sample travel data to demonstrate destination browsing, package filtering, cost calculation, and LocalStorage persistence.'
     },
     {
       category: 'Account & Prototype Notice',
       q: 'How does user login and data storage work in this prototype?',
-      a: 'This web application runs entirely in your browser using LocalStorage for demo user accounts, saved favourites, and bookings. A production deployment would connect to an encrypted backend server and payment gateway.'
+      a: 'This web application runs entirely in your browser using LocalStorage for demo user accounts, saved favourites, and bookings. A production deployment requires an encrypted backend server and database.'
     },
     {
       category: 'Custom Trips',
-      q: 'Can I customize the number of travelers or request special dietary meals?',
-      a: 'Absolutely. You can adjust the traveler count dynamically on the booking page to see live total pricing, and mention dietary or room preferences in the booking notes or Contact Us form.'
+      q: 'Can I change the number of travellers before booking?',
+      a: 'Yes. On the booking page, changing the number of travellers dynamically recalculates the subtotal, estimated 5% fee, and total cost.'
     }
   ]
 };

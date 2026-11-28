@@ -17,7 +17,7 @@
       <div class="container">
         <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Book Trip</span></div>
         <h1>Reserve Your Tour Package</h1>
-        <p>Select your destination, package, and travellers for an instant total calculation and immediate booking confirmation.</p>
+        <p>Select your destination, package, and travellers to calculate the total cost and create a sample booking.</p>
       </div>
     </section>
 
@@ -28,13 +28,13 @@
             <div class="panel">
               <h2 style="font-size:1.6rem; margin-bottom:6px;">Traveller & Trip Details</h2>
               <p style="color:var(--slate-500); font-size:0.93rem; margin-bottom:22px;">
-                Complete the form below to generate your confirmed WanderWise booking reference.
+                Complete the form below to generate a sample booking reference saved in your browser.
               </p>
 
               <form id="booking-form" novalidate style="display:grid; gap:16px;">
                 <div class="form-group">
                   <label for="bk-name">Customer Full Name *</label>
-                  <input id="bk-name" type="text" class="form-control" placeholder="e.g., Elena Vance" required>
+                  <input id="bk-name" type="text" class="form-control" placeholder="e.g., Full Name" required>
                   <span class="field-error" id="err-name"></span>
                 </div>
 
@@ -97,7 +97,7 @@
                 <div class="summary-line"><span>Price per person</span><strong id="summary-per-person">$0</strong></div>
                 <div class="summary-line"><span>Travellers</span><strong id="summary-travellers">2 Travellers</strong></div>
                 <div class="summary-line"><span>Package Subtotal</span><strong id="summary-subtotal">$0</strong></div>
-                <div class="summary-line"><span>Taxes & Concierge Fee (5%)</span><strong id="summary-taxes">$0</strong></div>
+                <div class="summary-line"><span>Estimated Taxes &amp; Service Fee (5%)</span><strong id="summary-taxes">$0</strong></div>
                 <div class="summary-total"><span>Total Estimated Cost</span><span id="summary-total">$0</span></div>
 
                 <div class="alert-banner alert-info" style="margin-top:18px; margin-bottom:0;">

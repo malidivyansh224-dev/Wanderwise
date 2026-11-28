@@ -36,7 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
       listEl.innerHTML = `
         <div class="empty-state">
           <h3>No ${activeFilter === 'all' ? '' : activeFilter} bookings found</h3>
-          <p>Ready to plan your next adventure? Browse our curated tour packages and reserve your spot in seconds.</p>
+          <p>Browse sample tour packages and create a test booking to view it here.</p>
           <a href="packages.html" class="btn btn-primary">Explore Tour Packages</a>
         </div>
       `;

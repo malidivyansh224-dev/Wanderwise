@@ -244,8 +244,8 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
 
           <div class="summary-line"><span>Base Cost (${saved.travellers} × ${formatPrice(saved.pricePerPerson)})</span><strong>${formatPrice(saved.travellers * saved.pricePerPerson)}</strong></div>
-          <div class="summary-line"><span>Taxes & Concierge Fee (5%)</span><strong>${formatPrice(saved.taxesAndFees)}</strong></div>
-          <div class="summary-total"><span>Total Paid / Reserved</span><span>${formatPrice(saved.totalPrice)}</span></div>
+          <div class="summary-line"><span>Estimated Taxes &amp; Service Fee (5%)</span><strong>${formatPrice(saved.taxesAndFees)}</strong></div>
+          <div class="summary-total"><span>Total Estimated Cost (Demo)</span><span>${formatPrice(saved.totalPrice)}</span></div>
 
           <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:28px;">
             <a href="bookings.html" class="btn btn-primary">View My Bookings</a>
